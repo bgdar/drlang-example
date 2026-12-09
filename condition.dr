@@ -1,0 +1,10 @@
+call std.drout
+
+
+int nilai = 3
+
+if nilai <= 10 :
+    nilai = 11
+    drout.log(nilai)
+else :
+    drout.log(false)

@@ -1,0 +1,7 @@
+call var.dr
+call sub.sub.dr
+call std.drout
+
+drout.log(var.test )
+
+sub.test();

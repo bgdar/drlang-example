@@ -1,0 +1,5 @@
+call std.drout
+
+pub fn test() :
+    int result = 1 + 3 
+    drout.log(result)

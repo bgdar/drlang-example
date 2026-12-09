@@ -1,0 +1,23 @@
+call std.drout
+
+int x = 10
+int value = 30 + (4 / 2 ) 
+// kali lebih dul dikerjalan Ghamma
+int y = 28 + 3 * 7 + 7 - 2 / 54 
+drout.log(value) // print x 
+drout.log(y)
+
+// function 
+fn pow(int x , int y ) -> int:
+    int result = x * y 
+    return result
+
+// float bsb = 300.0
+// str strrrss = 'ini strrrss'
+// entry point 
+fn best() :
+    // belum di handle di lexer
+    // log("program running")  
+    pow(10,2)
+    drout.log(pow(2,4))
+

@@ -1,0 +1,9 @@
+call std.drout
+
+int a = 0
+
+for a <= 10 :
+    drout.log(a)
+    if a == 3 :
+        drout.log("tiga dapat")
+    a += 1

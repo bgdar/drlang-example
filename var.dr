@@ -1,0 +1,36 @@
+call std.drout
+
+
+pub float test = 2.0 + 7.0 / 3.3
+
+float test_1 = 10.2 + 3.4  
+float result = test_1  * 2.2
+
+
+drout.log(result)
+drout.log(result)
+
+bool action = test == test_1
+drout.log(action)
+
+
+// ----- string  
+
+str name = "nama saya " + "agus"
+drout.log(name)
+
+
+// ---- bool 
+float sample1 = 2.3
+
+float sample2 = 5.0
+
+bool perbandingan = sample1 == sample2
+bool greaterThan = sample2 >= sample1
+bool uanri1 = not perbandingan
+
+drout.log("perbandingan : ")
+drout.log(perbandingan)
+drout.log("lebih besar dari")
+drout.log(greaterThan)
+drout.log(uanri1)

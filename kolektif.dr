@@ -1,0 +1,24 @@
+call std.drout
+
+// array test ( batasan nilai , dan batasan value)
+// arr test = [int,2][4,5] 
+// int arr1 = test[0]
+// drout.log(arr1)
+
+
+
+// vector test  ( tampa nilai  batasan )
+// vec vecss = [int][2,3,4]
+
+// list test  ( tampa batasan nilai dan value )
+// list example_list = [2 ,true, "asas",3.12]
+
+
+// obj test  
+obj sample_name = int {
+    1 : "ajmal", 
+    2 : "ahmad"
+}
+
+drout.log(sample_name[1])
+

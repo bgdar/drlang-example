@@ -1,0 +1,9 @@
+call std.drin
+call std.drout
+
+// ---------- std input -------- 
+
+str hasil = drin.input()
+drout.log("example input \n")
+drout.log(hasil)
+
