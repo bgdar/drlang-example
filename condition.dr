@@ -6,5 +6,5 @@ int nilai = 3
 if nilai <= 10 :
     nilai = 11
     drout.log(nilai)
-else :
+elif nilai == 2 :
     drout.log(false)

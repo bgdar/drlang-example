@@ -1,24 +1,47 @@
 call std.drout
 
+
+// -------------- Array ---------
+
 // array test ( batasan nilai , dan batasan value)
 // arr test = [int,2][4,5] 
 // int arr1 = test[0]
 // drout.log(arr1)
 
 
+// -------------- Vector ------------
+//vector test  ( tampa nilai  batasan )
+ //vec vecss = [int][2,3,4]
+ //int value_vec1 = vecss[2]
+ //drout.log(value_vec1)
+ //value_vec1[1] = 12 
+ //drout.log(vecss[1])
 
-// vector test  ( tampa nilai  batasan )
-// vec vecss = [int][2,3,4]
 
+// ------------- List -------------- 
 // list test  ( tampa batasan nilai dan value )
-// list example_list = [2 ,true, "asas",3.12]
+list example_list = [2 ,true, "asas",3.12]
+// bool list_bool = example_list[1]
+// drout.log(list_bool)
 
 
-// obj test  
-obj sample_name = int {
-    1 : "ajmal", 
-    2 : "ahmad"
-}
+// --------- Objek ----------- 
+// obj sample_name = int :
+//    1 : "ajmal", 
+//    2 : "ahmad"
 
-drout.log(sample_name[1])
+//obj sample_jurna = str :
+//    "key" : 2,
+//    "key2" : 3,
+
+//str name_obj = sample_name[2]
+//drout.log(sample_name[1]) 
+//drout.log(name_obj)
+
+//int name_obj_jurna = sample_jurna["key"]
+//drout.log(name_obj_jurna)
+
+// ubah  ( masih belum bisa sih wkwkw )
+// sample_jurna["key"] = "ini isi beda"
+//drout.log(sample_jurna["key"])
 

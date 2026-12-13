@@ -7,3 +7,9 @@ for a <= 10 :
     if a == 3 :
         drout.log("tiga dapat")
     a += 1
+
+
+
+for a >= 0 : 
+    drout.log(a)
+    a -= 1 
