@@ -1,6 +1,8 @@
 call std.drout
 
 int a = 0
+arr arr_satu = [int,2][12,54] 
+
 
 for a <= 10 :
     drout.log(a)
@@ -9,7 +11,12 @@ for a <= 10 :
     a += 1
 
 
+// for a >= 0 : 
+//    drout.log(a)
+//    a -= 1 
 
-for a >= 0 : 
-    drout.log(a)
-    a -= 1 
+
+// ------- Member ( in ) --------- 
+// *Bgdar : butuh penanganna di sisi loop statement agar menerima variabel yang belum di declar
+// for m_arr in arr_satu :
+//      drout.log(m_arr)

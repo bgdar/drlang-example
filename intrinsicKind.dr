@@ -1,0 +1,16 @@
+call std.drout 
+
+int sample1 = 21 
+arr arr_satu = [int,10][12,54] 
+
+// ------------- Type Off -------------- 
+drout.log(typeof(sample1))
+
+
+// --------- len ----------- 
+drout.log(len(arr_satu))
+
+// ----------- sizeof --------- 
+drout.log(sizeof(arr_satu))
+
+

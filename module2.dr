@@ -1,0 +1,11 @@
+call sub.sub.dr
+call function.dr
+call std.drout
+
+sub.test()
+function.ama(10,2)
+drout.log(function.ama(21,2))
+
+
+
+

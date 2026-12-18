@@ -1,6 +1,7 @@
 call std.drin
 call std.drout
-call std.util
+call std.util 
+call std.conv 
 
 // ---------- std input -------- 
 
@@ -9,6 +10,17 @@ call std.util
 // drout.log(hasil)
 
 
-// Utiliti 
+// --------- Conversi ------- 
+
+// str dua = "2" 
+// int dua_int = conv.int(2)
+// drout.log(dua)
+// drout.log(dua_int)
+
+
+// --------- Utiliti -------
+// Boostraping 
 float pangkatf = util.pow(7.2,10.0)
 drout.log(pangkatf)
+
+

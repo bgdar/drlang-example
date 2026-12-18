@@ -4,7 +4,7 @@ call std.drout
 // -------------- Array ---------
 
 // array test ( batasan nilai , dan batasan value)
-// arr test = [int,2][4,5] 
+ //arr test = [int,2][4,5] 
 // int arr1 = test[0]
 // drout.log(arr1)
 
@@ -21,9 +21,11 @@ call std.drout
 // ------------- List -------------- 
 // list test  ( tampa batasan nilai dan value )
 list example_list = [2 ,true, "asas",3.12]
-// bool list_bool = example_list[1]
-// drout.log(list_bool)
-
+example_list[1] = false
+bool list_bool = example_list[1]
+str list_str = example_list[2]
+drout.log(list_bool)
+drout.log(list_str)
 
 // --------- Objek ----------- 
 // obj sample_name = int :

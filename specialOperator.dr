@@ -1,0 +1,13 @@
+call std.drout 
+
+int sample1 = 21 
+arr arr_satu = [int,2][12,54] 
+
+
+// --------- Tenary ----------- 
+// str hasil_tenary = false ? "berhasil tenar" : "tidak berhasil tenary"
+// drout.log(hasil_tenary)
+
+// ------- Member ( in ) --------- 
+bool var_1 = 133 in arr_satu 
+drout.log(var_1)

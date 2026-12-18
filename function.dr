@@ -1,14 +1,14 @@
 call std.drout
 
-fn ama(int a , int b) -> int :
+pub fn ama(int a , int b) -> int :
      drout.log(a * b)
-     return 0
+     return 10
 
 fn pow(int a , int b) -> int :
     int result =  a * b
     return result
 
 
-ama(2,22)
+pub int hasil_ama = ama(2,22)
 drout.log(pow(10,2))
 // main_a()

@@ -1,0 +1,7 @@
+call std.file
+call std.drout 
+
+str f = file.open("data.txt", "r")
+drout.log(typeof(f))
+
+file.write(f, "halo")

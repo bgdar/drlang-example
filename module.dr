@@ -8,8 +8,8 @@ drout.log(var.test )
 drout.log(sublagi.sample_sub)
 
 // masih ada malaah saat assigment (semantic)
-// int maxsil = sublagi.max(22,10)
-//drout.log(maxsil)
+int maxsil = sublagi.max(22,10)
+drout.log(maxsil)
 // drout.log(sublagi.max(22,10))
 
 

@@ -1,15 +1,15 @@
-
 call std.drout
 
+// ------------  Bitwise ---------
+// int left = 23
+// int right = 10 
 
-// Bitwise 
-int left = 23
-int right = 10 
+// int andBitwise  = left & right 
+// int orBitwise = left | right 
+// int righBitwise = left >> right
 
-int andBitwise  = left & right 
-int orBitwise = left | right 
-int righBitwise = left >> right
+// drout.log(andBitwise)
+// drout.log(orBitwise)
+// drout.log(righBitwise)
 
-drout.log(andBitwise)
-drout.log(orBitwise)
-drout.log(righBitwise)
+
