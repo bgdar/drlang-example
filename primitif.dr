@@ -1,0 +1,14 @@
+call std.drout
+
+pub float test = 20.1  / 40.2  + 4.0
+drout.log("Hasil Aritmatik:")
+drout.log(test)
+
+
+// ----------- char kaetori 
+char char_satu = `w`
+
+aksara aksara_satu = '🚀'
+
+drout.log(char_satu)
+drout.log(aksara_satu)

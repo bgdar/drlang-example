@@ -5,6 +5,7 @@ arr arr_satu = [int,10][12,54]
 
 // ------------- Type Off -------------- 
 drout.log(typeof(sample1))
+drout.log(typeof(arr_satu))
 
 
 // --------- len ----------- 

@@ -8,6 +8,13 @@ fn pow(int a , int b) -> int :
     int result =  a * b
     return result
 
+fn innerFn(int data) -> int : 
+    int sample = 21 
+    fn sub_fn():
+        drout.log("inned fn")
+    drout.log(sub_fn())
+    return sample 
+
 
 pub int hasil_ama = ama(2,22)
 drout.log(pow(10,2))
