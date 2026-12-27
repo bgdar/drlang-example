@@ -1,0 +1,21 @@
+call std.drout 
+call std.drfb 
+call std.conv
+
+
+// inisilasais GUI app 
+int windowId  = drfb.init("app kk",400,500)
+
+
+drout.log(concat("status windows :",conv.to_str(windowId)))
+
+
+// sample lingkaran
+for drfb.pol_event(windowId) == 1 :
+    drfb.clear(windowId, 0x1E1E1E)
+    drfb.draw_rect(windowId,50,50,0xfff333)
+    drfb.present(windowId)
+
+
+
+
