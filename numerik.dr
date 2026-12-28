@@ -1,5 +1,0 @@
-call std.drout
-
-
-let hex1 = 0xfff222
-drout.log(hex1) // otomatis ke type i64
