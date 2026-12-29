@@ -1,5 +1,17 @@
 call std.drout
 
+
+
+// Unary operator 
+float plush = 30.0 
+float jadiMinus = - plush 
+float jadiPlus = +plush 
+
+drout.log(plush)
+drout.log(jadiMinus)
+drout.log(jadiPlus)
+
+
 // ------------  Bitwise ---------
 // int left = 23
 // int right = 10 

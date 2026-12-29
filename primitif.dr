@@ -5,6 +5,15 @@ drout.log("Hasil Aritmatik:")
 drout.log(test)
 
 
+// ---------- string
+str hellow = "hellow"
+drout.log(hellow)
+
+// str indexing yang di kemablikkan adalah type char 
+char huruf_l = hellow[2]
+drout.log(huruf_l)
+
+
 // ----------- char kaetori 
 char char_satu = `w`
 
